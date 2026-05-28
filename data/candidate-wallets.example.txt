@@ -1,0 +1,5 @@
+# Add one Solana wallet address per line, then run:
+# npm run index:wallets -- data/candidate-wallets.txt 500
+#
+# Example:
+# 11111111111111111111111111111111
